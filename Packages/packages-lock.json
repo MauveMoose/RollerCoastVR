@@ -1,9 +1,9 @@
 {
   "dependencies": {
     "com.google.xr.cardboard": {
-      "version": "file:D:/cardboard-xr-plugin",
+      "version": "file:com.google.xr.cardboard",
       "depth": 0,
-      "source": "local",
+      "source": "embedded",
       "dependencies": {
         "com.unity.inputsystem": "1.7.0",
         "com.unity.xr.management": "3.2.9",
