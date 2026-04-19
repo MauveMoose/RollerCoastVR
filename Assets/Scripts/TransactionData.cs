@@ -1,16 +1,13 @@
 using UnityEngine;
+using SQLite4Unity3d;
 
-public class TransactionData : MonoBehaviour
+public class TransactionData
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [PrimaryKey, AutoIncrement]
+    public int TransactionId { get; set; }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public int PurchaserId { get; set; }
+    public int ItemId { get; set; }
+    public bool Status { get; set; }
+
 }

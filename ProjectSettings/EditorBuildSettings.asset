@@ -5,9 +5,18 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Login.unity
+    guid: 5ecd347167fd45842a634a58a369227d
+  - enabled: 0
+    path: Assets/Scenes/Rollercoaster.unity
+    guid: eb8aff341f56ab64d85c8140808a89d8
+  - enabled: 1
+    path: Assets/Scenes/Track.unity
+    guid: 5aceec10745800243ba1d04fa4a1b2b3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 778372bef2c504e46bac798c3bb1c3ef, type: 2}

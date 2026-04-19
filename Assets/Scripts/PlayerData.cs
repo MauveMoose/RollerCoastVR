@@ -1,16 +1,11 @@
 using UnityEngine;
+using SQLite4Unity3d;
 
-public class PlayerData : MonoBehaviour
+public class PlayerData
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [PrimaryKey, AutoIncrement]
+    public int Id { get; set; }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public string Username { get; set; }
+    public string Password { get; set; }
 }
